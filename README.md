@@ -39,21 +39,102 @@ Prompt 5: Tabular Format Prompting
 4. Damaged product
 5. Payment failure"
 ## Output:
-The AI chatbot generates the following responses:
 
+### **Prompt 1: Straightforward Prompting – Output**
 
-Customer Query	     Chatbot Output
-Return                policy	Products can be returned according to the store's return policy and eligibility conditions.
-Order not delivered	  We apologize for the delay. Please check your order tracking details or contact support for assistance.
-Damaged product	      Sorry for the inconvenience. Please share your order details and product images to request a replacement.
-Refund status       	Your refund status can be checked using your order ID through the order history section.
-Payment failure     	Please check your payment status before attempting another transaction. If the amount was deducted, contact customer support.
+Hello! Thank you for contacting our online store.
 
+Our return policy allows customers to return eligible products within 7 days of delivery.
+
+- The product must be unused and in its original packaging.
+- Customers should provide the order ID and purchase details.
+- Once the return is approved, the refund will be processed within 5–7 business days.
+- Some products may not be eligible for return.
+
+Please contact our customer support team if you need help with a return.
+
+### **Prompt 2: Role-Based Prompting – Output**
+
+Hello! We sincerely apologize for the delay in delivering your order.
+
+We understand that waiting for your order can be frustrating.
+
+Please share your order ID so that we can check the delivery status.
+
+Possible solutions:
+
+1. Track the current location of your order.
+2. Contact the delivery partner regarding the delay.
+3. Arrange redelivery if the order was unsuccessful.
+4. If the order is lost, help you with a refund or replacement.
+
+Thank you for your patience and understanding!
+
+### **Prompt 3: Step-by-Step Prompting – Output**
+
+Hello! Sorry to hear that you received a damaged product. We will help you return it.
+
+**Step 1:** Log in to your online shopping account.
+
+**Step 2:** Go to the My Orders section and select the damaged product.
+
+**Step 3:** Click on the Return or Replace option.
+
+**Step 4:** Select "Product Damaged" as the reason.
+
+**Step 5:** Upload clear pictures showing the product damage, if requested.
+
+**Step 6:** Submit your return request.
+
+**Step 7:** Once approved, the delivery partner will collect the product.
+
+**Step 8:** After verification, you will receive a refund or replacement according to the store policy.
+
+Thank you for shopping with us!
+
+### **Prompt 4: Contextual Prompting – Output**
+
+Hello! We are sorry that your mobile phone arrived with a damaged screen.
+
+We understand your concern and apologize for the inconvenience.
+
+**Order Details:**
+
+- Product: Mobile Phone
+- Purchase Price: ₹15,000
+- Delivery Date: Yesterday
+- Issue: Damaged Screen
+- Customer Request: Replacement
+
+**Next Steps:**
+
+1. Log in to your shopping account.
+2. Open the My Orders section.
+3. Select the mobile phone order.
+4. Choose the "Replace Product" option.
+5. Select "Damaged Product" as the reason.
+6. Upload photographs of the damaged screen.
+7. Submit the replacement request.
+
+Our team will verify your request and arrange a replacement according to the store's policy.
+
+Thank you for giving us an opportunity to resolve this issue!
+
+### **Prompt 5: Tabular Format Prompting – Output**
+
+| Customer Query  | Chatbot Response                                                                                                            |
+| --------------- | --------------------------------------------------------------------------------------------------------------------------- |
+| Order Tracking  | Please provide your order ID to check the current delivery status.                                                          |
+| Product Return  | You can return eligible products through the My Orders section within the return period.                                    |
+| Refund Status   | Please share your order ID. We will help you check your refund status.                                                      |
+| Damaged Product | We apologize for the inconvenience. Please upload product images and submit a replacement or return request.                |
+| Payment Failure | Please check your bank balance and payment status. If money was deducted, contact customer support with the transaction ID. |
 Analysis of Output:
 - The chatbot provides quick responses to customer questions.
 - It uses polite and professional language.
 - It provides step-by-step guidance for customer problems.
 - It organizes information in a tabular format.
 - It improves the speed and efficiency of customer support.
+  
 ## Result:
 Thus, an AI-powered customer support chatbot was successfully designed using different prompting techniques. The chatbot handled various retail customer inquiries, provided relevant responses, and offered solutions for common customer problems. The experiment demonstrates how AI prompting techniques can improve customer service, reduce response time, and enhance customer satisfaction in a retail environme
