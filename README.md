@@ -40,6 +40,8 @@ Prompt 5: Tabular Format Prompting
 5. Payment failure"
 ## Output:
 The AI chatbot generates the following responses:
+
+
 Customer Query	     Chatbot Output
 Return                policy	Products can be returned according to the store's return policy and eligibility conditions.
 Order not delivered	  We apologize for the delay. Please check your order tracking details or contact support for assistance.
